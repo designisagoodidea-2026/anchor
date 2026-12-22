@@ -12,7 +12,7 @@
     "check:strict": "ANCHOR_TRANSLATION_MODE=strict tsx scripts/replay-layer4.ts"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.2"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
